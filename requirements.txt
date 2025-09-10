@@ -1,0 +1,46 @@
+# Web框架
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# 数据验证和设置
+pydantic>=2.5.0,<3.0.0
+pydantic-settings>=2.1.0,<3.0.0
+
+# 文件处理
+pypdf>=3.1.0,<5.0.0  # 替代PyPDF2，更好的维护和性能
+python-docx>=1.1.0,<2.0.0
+python-pptx>=0.6.23,<1.0.0
+
+# AI服务
+openai>=1.3.0,<2.0.0  # 支持Python 3.8+，完全兼容3.10
+
+# 文档生成
+reportlab>=4.0.7,<5.0.0  # 4.0+版本纯Python实现，完全支持3.10
+
+# 文件上传处理
+python-multipart>=0.0.6,<1.0.0
+
+# 异步文件操作
+aiofiles>=23.2.1,<25.0.0  # 完全支持Python 3.10
+
+# 环境变量
+python-dotenv>=1.0.0,<2.0.0
+
+# HTTP客户端
+httpx>=0.25.2,<0.29.0  # 完全支持Python 3.10
+requests>=2.31.0,<3.0.0  # 用于AI服务API调用
+
+# 日志
+loguru>=0.7.2,<1.0.0  # 完全支持Python 3.10
+
+# 类型注解
+typing-extensions>=4.8.0,<5.0.0  # Python 3.10兼容
+
+# 工具依赖
+packaging>=21.0,<25.0.0  # 版本比较工具，用于环境检查脚本
+
+# 开发依赖（可选）
+pytest==7.4.3
+pytest-asyncio==0.21.1
+# black==23.11.0
+# flake8==6.1.0
