@@ -551,13 +551,13 @@ window.addEventListener('resize', function() {
     // Adjust layout if needed
     if (window.innerWidth <= 768) {
         // Mobile adjustments
-        document.querySelectorAll('.preview-actions').forEach(actions => {
+        document.querySelectorAll('.header-actions').forEach(actions => {
             actions.style.flexDirection = 'column';
             actions.style.gap = '0.5rem';
         });
     } else {
         // Desktop adjustments
-        document.querySelectorAll('.preview-actions').forEach(actions => {
+        document.querySelectorAll('.header-actions').forEach(actions => {
             actions.style.flexDirection = 'row';
             actions.style.gap = '1rem';
         });
